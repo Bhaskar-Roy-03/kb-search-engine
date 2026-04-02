@@ -1,6 +1,12 @@
 # 🔍 Knowledge-Base Search Engine
 
-> Upload PDFs or text files — then ask questions in plain English. Answers are synthesised by **Gemini 1.5 Flash** using Retrieval-Augmented Generation (RAG).
+> Upload PDFs or text files — then ask questions in plain English. Answers are synthesised by **Gemini 2.0 Flash** using Retrieval-Augmented Generation (RAG).
+
+---
+
+## 🎥 Demo Video
+
+▶️ [Click here to watch the demo](https://drive.google.com/file/d/1Po76YZ0GRfrJ_iYxY4ThnBAUcEh2PVqV/view?usp=drive_link)
 
 ---
 
@@ -83,7 +89,7 @@ Documents (PDF/TXT)
   → FAISS top-K
        │
        ▼
-  Gemini 1.5 Flash
+  Gemini 2.0 Flash
   (RAG synthesis)
        │
        ▼
@@ -123,7 +129,7 @@ curl -X POST http://localhost:8000/query \
 | `GEMINI_API_KEY` | — | **Required.** Your Google AI Studio key |
 | `CHUNK_SIZE` | 400 | Words per chunk |
 | `CHUNK_OVERLAP` | 80 | Overlap between chunks |
-| `GEMINI_MODEL` | `gemini-1.5-flash` | Model used for synthesis |
+| `GEMINI_MODEL` | `gemini-2.0-flash` | Model used for synthesis |
 
 ---
 
@@ -132,7 +138,7 @@ curl -X POST http://localhost:8000/query \
 - **Backend**: FastAPI + Uvicorn
 - **Retrieval**: TF-IDF embeddings → FAISS (cosine similarity)
 - **PDF parsing**: pdfplumber
-- **LLM synthesis**: Google Gemini 1.5 Flash
+- **LLM synthesis**: Google Gemini 2.0 Flash
 - **Frontend**: Vanilla HTML/CSS/JS (zero build step)
 
 ---
